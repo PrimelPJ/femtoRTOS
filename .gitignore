@@ -1,0 +1,6 @@
+build/
+kernel/*.o
+*.csv
+*.svg
+*.db
+.DS_Store
